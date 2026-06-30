@@ -1,0 +1,15 @@
+{
+  "name": "cricket-score-app",
+  "version": "1.0.0",
+  "description": "Cricket score app displaying match results fetched from CricAPI",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
